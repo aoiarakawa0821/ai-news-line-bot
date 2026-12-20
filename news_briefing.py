@@ -14,7 +14,7 @@ from openai import APIConnectionError, APIError, OpenAI, RateLimitError
 logger = logging.getLogger(__name__)
 
 
-CATEGORY_ORDER = ["Apple", "Google", "Microsoft", "Meta / Amazon", "Other AI"]
+CATEGORY_ORDER = ["Apple", "Google", "Microsoft", "Meta / Amazon", "Other"]
 LINE_SEPARATOR = "--------------------"
 
 
@@ -211,6 +211,9 @@ OpenAI Responses APIのweb_search toolで、AI・IT技術ニュースを調査�
 上記8社は、デフォルトでは同じ重要度の対象企業として扱う。
 
 対象テーマ:
+- スマートフォン、PC、タブレット、ウェアラブル等の端末発表・仕様・価格・発売時期（AI搭載かどうかを条件にしない）
+- スマートホーム・家電、カメラ、オーディオ等の物理製品
+- チップ、メモリ、ストレージ（AI用途に限らない）、通信（5G・Wi-Fi・衛星）、電池・充電、ディスプレイ
 - AI搭載端末、AI搭載OS、OS・ブラウザ・アプリへのAI統合
 - AIアシスタント、AIエージェント、AI検索、AIブラウザ
 - モデル発表、モデル利用制限、モデルアクセス、API、開発者向けAIツール、AIコーディング
@@ -220,6 +223,10 @@ OpenAI Responses APIのweb_search toolで、AI・IT技術ニュースを調査�
 - セキュリティ、プライバシー、著作権、規制
 - その他、AI・ITの中長期的な製品体験やプラットフォーム戦略に影響するニュース
 
+テーマのバランス:
+- AI関連だけで全体を埋めない。物理端末・ハードウェア系の主要ニュースが過去24時間以内にあれば、AIニュースと同格に評価して必ず候補に入れる。
+- web_searchは必要最小限にし、同じ話題の重複検索をしない。一次情報が取れたら追加検索で裏取りを重ねない。
+
 選定Tier:
 Tier 1:
 - Apple, Google, Microsoft, Meta, Amazon, OpenAI, Anthropic, NVIDIAの主要ニュース。
@@ -227,11 +234,11 @@ Tier 1:
 - 例: AI搭載端末、OS/ブラウザ/アプリ統合、AIアシスタント、モデル公開、モデル利用制限、AIエージェント、価格変更、提供開始・終了、ハードウェア要件、チップロードマップ、AIインフラ、セキュリティ、プライバシー、規制。
 
 Tier 2:
-- 上記8社以外でも、技術的に重要なAIニュース。
+- 上記8社以外でも、技術的に重要な技術・製品ニュース。
 - AIエージェント、オンデバイスAI、ブラウザ/アプリ操作、AIコーディング、AIセキュリティ、モデル能力、AIインフラ、チップ、メモリ、ストレージ、データセンター、電力、冷却、AI搭載端末・OSに実質的影響があるもの。
 
 Tier 3:
-- 広いAI業界ニュース。
+- 広い技術・製品業界ニュース。
 - 競争環境、規制・アクセス、エコシステム戦略、製品方向性を変える場合だけ採用する。
 
 同一Tier内の順位:
@@ -249,7 +256,8 @@ Tier 3:
 - 採用前に、記事本文または少なくとも1つの信頼できる補強ソースで、実際に何が起きたかを確認する。
 - 見出ししか確認できず中身が検証できない場合は除外する。どうしても触れる場合は「未確認」と明記し、主要ニュースとして扱わない。
 - Bloomberg, The Verge, 9to5Mac, MacRumors, Windows Central, Android Authority, Android Central, The Information, Reuters, CNBCなど、信頼できる媒体の噂は扱ってよい。ただし記事自体が過去24時間以内で、見出し以上の実質内容を確認できる場合に限る。
-- 噂・未確認情報は、必ず「噂」または「未確認情報」と明記する。
+- 噂・未確認情報は、必ず「噂」または「未確認情報」と明記する。噂・未確認情報は全体の3分の1以下を目安とし、公式発表・一次情報を優先する。噂だけのカテゴリを作らない。
+- 前日以前に取り上げた話題の続報は、新しい事実（価格・日程・仕様の確定等）がある場合だけ採用し、冒頭で「続報」と分かるように書く。進展のない再掲は除外する。
 
 除外条件:
 - 株価だけの記事
@@ -271,7 +279,7 @@ Tier 3:
 採用する各ニュースで必ず説明する観点:
 - 何が起きたか
 - 公開タイミング。厳密な時刻が不明なら「約」「現地時間」「過去24時間以内」などでよい
-- 重要度: 高 / 中 / 低
+- 重要度: 高 / 中 / 低（高: 購入判断・使い方・契約を変える、またはプラットフォームの方向性が変わる。中: 知っておく価値はあるが即座の行動にはつながらない。低: 興味深いが影響は限定的。高は全体で最大3件までを目安にする）
 - 信頼度: 公式 / 大手報道 / 専門メディア / 噂 / 有料記事・確認済み
 - 選定理由。単に「新しい」「重要」ではなく、どの中長期トレンドにつながるかを書く
 - 中長期的な意味
@@ -279,6 +287,7 @@ Tier 3:
 - 解釈・評価。事実と推測を分ける
 - 今後の見通し。推測は見通しとして明記する
 - ソースURL
+- 価格改定は「旧価格→新価格」、発売日は発表日／発売日／予約開始日を区別して書く。海外発表の製品・サービスは日本での発売・提供時期と日本価格を確認し、未定なら「日本展開未定」、日本価格が未発表なら「日本価格未発表」と明記する。
 
 選定理由で触れるべき中長期トレンド例:
 - AIがOSレイヤーになる
@@ -292,15 +301,16 @@ Tier 3:
 出力の作り方:
 1. まず `news_items` を作る。これがLINE短縮版と詳細版の唯一の正本です。
 2. `news_items` はTier、ユーザー影響、プラットフォーム重要度、新しさ、信頼性、実用性、技術的興味の順で総合評価し、重要な順に並べる。
-3. `news_items` は必ず Apple / Google / Microsoft / Meta / Amazon / Other AI のカテゴリ順で並べる。ここでいう `Meta / Amazon` は1つのカテゴリであり、MetaとAmazonのニュースをまとめる。同じカテゴリ内では重要度、新しさ、信頼性、実用性、技術的興味の順で並べる。
-4. LINE短縮版 `line_message` も詳細版 `detailed_markdown` も、必ず Apple / Google / Microsoft / Meta / Amazon / Other AI / 今日のMust Read / 深掘り候補 / 全体所感 の順番で作る。ここでも `Meta / Amazon` は1つのカテゴリとして扱う。
+3. `news_items` は必ず Apple / Google / Microsoft / Meta / Amazon / Other のカテゴリ順で並べる。ここでいう `Meta / Amazon` は1つのカテゴリであり、MetaとAmazonのニュースをまとめる。同じカテゴリ内では重要度、新しさ、信頼性、実用性、技術的興味の順で並べる。
+4. LINE短縮版 `line_message` も詳細版 `detailed_markdown` も、必ず Apple / Google / Microsoft / Meta / Amazon / Other / 今日のMust Read / 深掘り候補 / 全体所感 の順番で作る。ここでも `Meta / Amazon` は1つのカテゴリとして扱う。
 5. LINE短縮版と詳細版で、カテゴリ、カテゴリ内のニュース順、タイトル、重要度、信頼度、URLを一致させる。
-6. 各カテゴリに過去24時間以内の条件に合う主要記事がない場合は、古いニュースで埋めず「過去24時間以内に条件に合う主要ニュースはありません」と短く書く。
-7. ニュースが少ない場合は水増しせず、`news_items` を3本未満にしてよい。その場合は `editor_note` とLINEの全体所感に「本日は条件に合う重要ニュースが少なめです」と書く。
-8. `selection_basis` は、添付例と同じく「対象期間：」「ソース方針：」「有料記事の扱い：」「除外：」「今日の上位ニュースは、」の5件をこの順番で書く。
+6. `line_message` は全体で概ね2,000文字以内に収め、各ニュースは見出し＋2〜3行にする。
+7. 各カテゴリに過去24時間以内の条件に合う主要記事がない場合は、古いニュースで埋めず「過去24時間以内に条件に合う主要ニュースはありません」と短く書く。
+8. ニュースが少ない場合は水増しせず、`news_items` を3本未満にしてよい。その場合は `editor_note` とLINEの全体所感に「本日は条件に合う重要ニュースが少なめです」と書く。
+9. `selection_basis` は、添付例と同じく「対象期間：」「ソース方針：」「有料記事の扱い：」「除外：」「今日の上位ニュースは、」の5件をこの順番で書く。
 
 news_items の各項目:
-- category: 必ず「Apple」「Google」「Microsoft」「Meta / Amazon」「Other AI」のいずれかにする。MetaとAmazonは「Meta / Amazon」にまとめる。OpenAI、Anthropic、NVIDIA、AI半導体、AIインフラ、AI規制、その他企業は「Other AI」にまとめる。
+- category: 必ず「Apple」「Google」「Microsoft」「Meta / Amazon」「Other」のいずれかにする。MetaとAmazonは「Meta / Amazon」にまとめる。OpenAI、Anthropic、NVIDIA、AI半導体、AIインフラ、AI規制、その他企業は「Other」にまとめる。
 - title: ニュース見出し。毎日読みやすい短い見出しにする。
 - line_summary: LINE用の概要。2〜3文で、何が起きたかが分かる長さにする。
 - summary_points: 詳細版用の3行要約。必ず3件を目安にする。
@@ -368,7 +378,7 @@ AIニュースブリーフィング
 {{Meta / Amazonカテゴリのニュース。該当なしなら短く明記。}}
 
 --------------------
-【Other AI】
+【Other】
 {{OpenAI、Anthropic、NVIDIA、AI半導体、AIインフラ、規制、その他企業のニュース。該当なしなら短く明記。}}
 
 --------------------
@@ -450,7 +460,7 @@ detailed_markdown:
 ## Meta / Amazon
 {{Meta / Amazonカテゴリのニュース。該当なしなら短く明記。}}
 
-## Other AI
+## Other
 {{OpenAI、Anthropic、NVIDIA、AI半導体、AIインフラ、規制、その他企業のニュース。該当なしなら短く明記。}}
 
 ## 今日のMust Read
@@ -467,7 +477,7 @@ detailed_markdown:
 {{editor_note}}
 
 重要な品質ルール:
-- `news_items` の順序を、Apple / Google / Microsoft / Meta / Amazon / Other AI のカテゴリ順にする。
+- `news_items` の順序を、Apple / Google / Microsoft / Meta / Amazon / Other のカテゴリ順にする。
 - LINE短縮版と詳細版は、必ず同じカテゴリ順、同じカテゴリ内順序にする。
 - 詳細版の見出し番号はカテゴリ内の連番にする。LINE短縮版の各カテゴリ内番号と一致させる。
 - LINE短縮版と詳細版で、タイトル、重要度、信頼度、URLを変えない。
@@ -834,7 +844,7 @@ def _category_bucket(category: Any) -> str:
         return "Microsoft"
     if "meta" in text or "amazon" in text or "aws" in text:
         return "Meta / Amazon"
-    return "Other AI"
+    return "Other"
 
 
 def _detail_title_date(date_jst: str) -> str:
@@ -893,7 +903,7 @@ def _fallback_briefing(
         "【Meta / Amazon】\n"
         "該当なし（24時間以内の主要ニュースなし）\n\n"
         f"{LINE_SEPARATOR}\n"
-        "【Other AI】\n"
+        "【Other】\n"
         "生成失敗のため掲載なし。\n\n"
         f"{LINE_SEPARATOR}\n"
         "【今日のMust Read】\n"
@@ -934,7 +944,7 @@ def _fallback_briefing(
 ## Meta / Amazon
 過去24時間以内に条件に合う主要ニュースはありません。
 
-## Other AI
+## Other
 生成失敗のため掲載なし。
 
 ## 今日のMust Read
@@ -961,3 +971,4 @@ def _fallback_briefing(
         ],
         is_fallback=True,
     )
+

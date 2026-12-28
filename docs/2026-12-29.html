@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース詳細ブリーフィング</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --paper: #ffffff;
+      --text: #18202a;
+      --muted: #5f6b7a;
+      --line: #d8dee7;
+      --accent: #0b6bcb;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(18px, 4vw, 40px);
+    }
+    h1, h2, h3 {
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      margin: 0 0 1.2rem;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      margin-top: 2rem;
+      padding-top: 1.4rem;
+      font-size: 1.35rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin-top: 1.4rem;
+    }
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    code {
+      background: #eef2f7;
+      border-radius: 4px;
+      padding: 0.1rem 0.3rem;
+    }
+    blockquote {
+      margin: 1rem 0;
+      padding-left: 1rem;
+      color: var(--muted);
+      border-left: 4px solid var(--line);
+    }
+    .footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+<h1>AIニュース詳細ブリーフィング</h1>
+<p>配信基準時刻：2026年12月29日 7:00 JST</p>
+<h2>Selection basis / 選定基準</h2>
+<ul>
+<li>対象期間：2026年12月28日07:00〜12月29日07:00 JSTの24時間。公開日時を確認できた記事のみを採用し、締切直前の新着記事を優先。</li>
+<li>ソース方針：主要8社を同等に評価し、公式発表・一次情報・大手報道・専門メディアを優先。AIと物理端末・半導体の双方を対象とし、記事本文まで確認。</li>
+<li>有料記事の扱い：見出しだけでは採用せず、本文または信頼できる補強情報で内容を確認できる場合に限定。今回は採用なし。</li>
+<li>除外：対象期間外の記事、公開時刻から24時間枠への該当を確認できない記事、進展のない再掲、株価・決算・投資家向け情報だけの記事、広告、未検証情報。</li>
+<li>今日の上位ニュースは、AirPods Pro 3によるiPhoneのストレージ消費問題、米国の半導体輸出規制強化、NVIDIA製AIチップ搭載サーバーの不正移転を巡る起訴の3件。</li>
+</ul>
+<h2>今日の結論</h2>
+<ul>
+<li>AirPods Pro 3の接続時に、一部のiPhoneでシステムデータが異常に増加。利用者は空き容量を確認したい。</li>
+<li>米国の対中半導体規制は、先端チップの追跡から半導体製造装置の保守にまで対象を拡大する見通し。</li>
+<li>シンガポールでNVIDIA製チップ搭載サーバー576台の移転を巡る起訴。AIインフラの流通管理が重要になっている。</li>
+</ul>
+<h2>Apple</h2>
+<h3>1. AirPods Pro 3でiPhoneの空き容量が急減する不具合</h3>
+<p>公開タイミング：2026年12月29日06:43 JST（米国太平洋時間12月28日13:43、締切17分前）<br>
+重要度：高<br>
+信頼度 / ソース種別：専門メディア</p>
+<p>3行要約<br>
+- AirPods Pro 3のファームウェア「9B47」を繰り返しダウンロード・展開する問題が報告された。<br>
+- 1回約18MBのファイルが蓄積し、システムデータが130GBを超えたという利用者報告もある。<br>
+- MacRumorsはiOS 27.4ベータ版で再現し、1回の再接続後に約300MBの空き容量減少を確認した。</p>
+<p>選定理由<br>
+周辺機器の自動更新がスマートフォン本体の利用に影響する事例であり、Apple製品間の連携とOSのストレージ管理という中長期的な課題に直結するため。</p>
+<p>中長期的な意味<br>
+ウェアラブルやスマートアクセサリーの普及に伴い、端末間の自動更新、不要ファイルの削除、異常時の処理停止といった仕組みの信頼性が製品体験を左右する。</p>
+<p>あなたにとっての意味<br>
+AirPods Pro 3利用者は「設定→一般→iPhoneストレージ→システムデータ」を確認。異常増加時はBluetooth設定から登録解除を検討したい。</p>
+<p>解釈・評価<br>
+事実：MacRumorsが更新処理の繰り返しと容量減少を再現した。記事ではファームウェア配信情報の不整合が原因と説明している。評価：すべての利用者に発生するわけではなく、130GB超は個別の報告。Appleによる公式な原因確定や修正完了は記事時点で確認できない。</p>
+<p>次に起きそうなこと<br>
+見通し：配信情報の修正やOS側の更新処理改善が期待される。登録解除で悪化を抑えられる可能性があるが、再接続すると再発する場合がある。修正時期は未発表。</p>
+<p>ソースURL<br>
+https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/</p>
+<h2>Google</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Microsoft</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Meta / Amazon</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Other</h2>
+<h3>1. 続報：米半導体規制、先端チップ追跡と製造装置の保守まで拡大へ</h3>
+<p>公開タイミング：2026年12月28日19:28 JST（10:28 UTC、約11時間32分前）<br>
+重要度：高<br>
+信頼度 / ソース種別：大手報道</p>
+<p>3行要約<br>
+- 米議会を通過した半導体規制関連措置は、大統領の署名がないまま2027年1月1日に法律となる見込み。<br>
+- 海外向け先端半導体の追跡や、一部の下位グレードのAIチップに対する輸出監督を強化する。<br>
+- 中国に販売済みの一部製造装置についても、第三国企業の保守サービスに米国の承認が必要になる。</p>
+<p>選定理由<br>
+AIインフラへのアクセス制限が、GPUの販売だけでなく、半導体製造設備の維持・管理にまで広がるため。NVIDIAの事業戦略と日本企業の供給網の双方に関係する。</p>
+<p>中長期的な意味<br>
+AIモデル開発に必要な計算資源の調達が、技術力や資金力だけでなく、輸出管理と製造設備の保守体制にも左右される。各国が独自の半導体供給網を構築する動きが強まる可能性がある。</p>
+<p>あなたにとっての意味<br>
+GPUやメモリの供給、AIサービスの地域差を考えるうえで重要。日本のPCやスマートフォンの値上げが確定したわけではない。</p>
+<p>解釈・評価<br>
+事実：12月28日公開のAP通信の記事が、成立予定日と規制対象の広がりを報じた。日本の東京エレクトロンやオランダのASMLへの影響も指摘されている。評価：AIチップ本体だけでなく、製造能力を維持するためのサービスまで対象になる点が重要。個別企業への影響額や消費者価格への転嫁は未確定。</p>
+<p>次に起きそうなこと<br>
+見通し：2027年1月1日の成立予定と、その後の具体的な適用範囲、同盟国の対応、中国側の対抗措置が焦点になる。AIモデルの開発費用や提供時期に影響する可能性もある。</p>
+<p>ソースURL<br>
+https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd</p>
+<h3>2. 続報：NVIDIA搭載サーバー576台の移転でシンガポール企業を起訴</h3>
+<p>公開タイミング：2026年12月28日14:45 JST（05:45 UTC、約16時間15分前）<br>
+重要度：中<br>
+信頼度 / ソース種別：大手報道</p>
+<p>3行要約<br>
+- シンガポールで12月28日、Megaspeed Internationalがサーバー取引を巡る2件の容疑で起訴された。<br>
+- 対象はNVIDIA製チップ搭載サーバー576台で、報道による総額は1億6,180万米ドル。<br>
+- シンガポールでの事件は米国の輸出規制違反そのものを問うものではなく、現地企業間の取引が対象。</p>
+<p>選定理由<br>
+AI半導体の流通経路と最終利用者の確認が、クラウド事業者やGPU販売企業の事業運営に影響する具体的な事例であるため。</p>
+<p>中長期的な意味<br>
+GPUの販売後も設置先や移転先を確認する必要性が高まり、AIインフラの調達・転売・クラウド提供における管理負担が増える可能性がある。</p>
+<p>あなたにとっての意味<br>
+海外GPUクラウドを選ぶ際、料金や性能に加えて、運営企業の信頼性やサービス継続性にも注目したい。</p>
+<p>解釈・評価<br>
+事実：12月28日公開のAP通信の記事が現地での起訴を報じた。起訴されたのはMegaspeedであり、NVIDIA自体ではない。評価：米国の輸出管理問題と関連する背景はあるが、今回の訴追内容とは区別する必要がある。有罪が確定したわけでもない。</p>
+<p>次に起きそうなこと<br>
+見通し：次回期日とされる2027年2月22日に向けた司法手続きに注目。GPU販売時の顧客確認や、クラウド事業者による資産管理の強化につながる可能性がある。</p>
+<p>ソースURL<br>
+https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2</p>
+<h2>今日のMust Read</h2>
+<ol>
+<li>AirPods Pro 3でiPhoneの空き容量が急減する不具合<br>
+   - 理由: 締切17分前の新着。利用者が今すぐ確認できる症状と暫定対処法があるため。<br>
+   - URL: https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/</li>
+<li>続報：米半導体規制、先端チップ追跡と製造装置の保守まで拡大へ<br>
+   - 理由: 2027年のAI計算資源の供給と、日本の半導体産業への影響を理解するため。<br>
+   - URL: https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd</li>
+<li>続報：NVIDIA搭載サーバー576台の移転でシンガポール企業を起訴<br>
+   - 理由: AI半導体の流通管理が実際の取引にどう影響するかを知るため。<br>
+   - URL: https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2</li>
+</ol>
+<h2>深掘り候補</h2>
+<ul>
+<li>AirPodsの自動更新とiOSの容量管理：修正後に空き容量が回復するか。</li>
+<li>米国の半導体規制と日本企業：製造装置の保守制限が供給網に及ぼす影響。</li>
+<li>GPUクラウドの信頼性：最終利用者の確認強化が契約や提供地域を変えるか。</li>
+</ul>
+<h2>全体所感</h2>
+<p>公式発表の採用はなく、専門メディアの実機検証と大手報道が中心です。個人向けにはストレージ管理、AI業界では半導体の利用・流通管理に注目したい一日です。同日中の再調査では、対象時間内に公開された記事が新たに検索結果へ反映され、選定が変わる可能性があります。</p>
+    </article>
+    <p class="footer">Generated by GitHub Actions</p>
+  </main>
+</body>
+</html>

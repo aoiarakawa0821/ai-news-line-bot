@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース詳細ブリーフィング</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --paper: #ffffff;
+      --text: #18202a;
+      --muted: #5f6b7a;
+      --line: #d8dee7;
+      --accent: #0b6bcb;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(18px, 4vw, 40px);
+    }
+    h1, h2, h3 {
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      margin: 0 0 1.2rem;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      margin-top: 2rem;
+      padding-top: 1.4rem;
+      font-size: 1.35rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin-top: 1.4rem;
+    }
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    code {
+      background: #eef2f7;
+      border-radius: 4px;
+      padding: 0.1rem 0.3rem;
+    }
+    blockquote {
+      margin: 1rem 0;
+      padding-left: 1rem;
+      color: var(--muted);
+      border-left: 4px solid var(--line);
+    }
+    .footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+<h1>AIニュース詳細ブリーフィング</h1>
+<p>配信基準時刻：2026年12月30日 7:00 JST</p>
+<h2>Selection basis / 選定基準</h2>
+<ul>
+<li>対象期間：2026年12月29日07:00〜12月30日07:00 JSTの24時間。取得時点で確認できた期間内の新規公開記事・公式発表を対象とする。</li>
+<li>ソース方針：主要8社を同等に評価し、公式発表と一次情報を優先。日本語記事に加え、海外の公式ブログ、大手報道、専門メディアの本文を確認した。</li>
+<li>有料記事の扱い：見出しだけでは採用せず、実質的な内容を確認できる場合に限定。本日の採用記事はすべて本文を確認できた。</li>
+<li>除外：対象期間外の記事、進展のない再掲、株価・投資家向け情報、広告、内容を検証できない噂、製品への影響が乏しい記事。</li>
+<li>今日の上位ニュースは、GoogleのGeminiモデルコード流出、Anthropicの端末情報収集機能の撤去、米議会のAI公聴会決定。ハードウェアでは96GBのメモリを搭載する新型GPUにも注目した。</li>
+</ul>
+<h2>今日の結論</h2>
+<ul>
+<li>GoogleがGemini 4の2モデルに関するコード流出を公表。利用者データへの不正アクセスを示す痕跡は確認されていない。</li>
+<li>AnthropicがClaude Desktopの端末情報収集テストを終了。個人ユーザーはアプリの更新を確認したい。</li>
+<li>米下院が2027年2月9日に主要AI企業経営者の公聴会を予定。自主規制から法的監督への移行が焦点になる。</li>
+<li>中国のMoore Threadsが96GBのビデオメモリを搭載した個人向けGPUを発表。ローカルAIのハードウェア競争にも注目。</li>
+</ul>
+<h2>Apple</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Google</h2>
+<h3>1. Gemini 4のコード流出、Googleが正式公表</h3>
+<p>公開タイミング：公式発表日：2026年12月29日（米国時間、過去24時間以内）<br>
+重要度：高<br>
+信頼度 / ソース種別：公式</p>
+<p>3行要約<br>
+- Googleが12月29日付の公式発表で、12月24〜25日に発生した不正侵入を公表した。<br>
+- 攻撃者はGemini 4 HydrogenとGemini 4 Carbonの一部バージョンのコードのコピーを取得した。<br>
+- Googleはアクセスを遮断。顧客・利用者・学習データへの不正アクセスや、未公開モデルへの侵入を示す痕跡は確認されていない。</p>
+<p>選定理由<br>
+AIモデルそのものが保護すべき重要な技術資産となり、モデル開発環境のセキュリティがプラットフォーム競争を左右する段階に入っているため。</p>
+<p>中長期的な意味<br>
+AI企業には、利用者情報の保護に加え、モデル開発環境や試験環境を含めた厳格なアクセス管理が求められる。モデルの提供方法や開発者向けアクセス条件にも影響する可能性がある。</p>
+<p>あなたにとっての意味<br>
+現時点ではGeminiの利用履歴が流出したとの発表ではありません。利用停止を急ぐより、Googleの追加調査結果を確認することが重要です。</p>
+<p>解釈・評価<br>
+事実として確認されたのは2モデルに関するコードの取得であり、モデル全体や学習済み重みの流出まで確認されたわけではない。利用者データの侵害とも区別する必要がある。(<a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog.google</a>)</p>
+<p>次に起きそうなこと<br>
+見通し：Googleによる追加調査と、AI業界全体での開発環境の防御強化が進む可能性がある。サービスの利用条件変更は現時点で発表されていない。</p>
+<p>ソースURL<br>
+https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</p>
+<h2>Microsoft</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Meta / Amazon</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Other</h2>
+<h3>1. 続報：Claudeの端末情報収集機能を撤去</h3>
+<p>公開タイミング：2026年12月29日の公式説明・同日報道（過去24時間以内）<br>
+重要度：高<br>
+信頼度 / ソース種別：公式</p>
+<p>3行要約<br>
+- Anthropicは12月15〜27日にClaude Desktopで実施した不正利用防止テストの対象範囲と収集項目を説明した。<br>
+- 端末識別情報やハードウェア構成、セキュリティ設定などを収集。会話、文書、入力内容は読み取っていないと説明している。<br>
+- 全利用者について機能を停止し、収集データを原則削除。デスクトップ版の更新で該当コードを除去でき、スマートフォン版も今後撤去する。</p>
+<p>選定理由<br>
+AIアプリがPCやスマートフォンに深く統合される中、不正利用対策と利用者のプライバシーの境界が製品選択に直結するため。</p>
+<p>中長期的な意味<br>
+AIエージェントが端末を操作する時代には、取得する情報の範囲、取得目的、保存期間、事前説明がモデル性能と並ぶ評価基準になる。</p>
+<p>あなたにとっての意味<br>
+Claude Desktopを最新版に更新してください。標準のstable版では20.3155.2が撤去対応版です。個人アカウントを仕事用PCで使っていた場合も対象になり得ます。</p>
+<p>解釈・評価<br>
+事実：対象はFree、Pro、Max、Ultraの利用アカウントの10％未満で、Team、Enterprise、API、ターミナル版Claude Codeは対象外。Anthropicは必要以上に広い機能を実装していたことを認めた。評価：不正利用防止の必要性とは別に、情報収集についての説明不足が信頼上の問題となった。(<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">support.claude.com</a>)</p>
+<p>次に起きそうなこと<br>
+見通し：iOS・Android版でも今後の更新で関連コードを撤去する予定。今後は類似テストの事前説明やデータ収集の透明性が注目される。</p>
+<p>ソースURL<br>
+https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</p>
+<h3>2. 米議会、主要AI企業5社のトップを公聴会へ</h3>
+<p>公開タイミング：2026年12月30日02:49 JST（AP通信、約4時間前）<br>
+重要度：中<br>
+信頼度 / ソース種別：大手報道</p>
+<p>3行要約<br>
+- 米下院エネルギー・商業委員会の次期委員長が、主要AI企業経営者を招く公聴会の予定を公表した。<br>
+- 証言予定者はサム・アルトマン、ダリオ・アモデイ、スンダー・ピチャイ、マーク・ザッカーバーグ、イーロン・マスクの5人。<br>
+- 開催予定日は2027年2月9日。次期委員長は法的な実効性を持つAIルールの整備に意欲を示している。</p>
+<p>選定理由<br>
+主要AI企業の自主的な安全対策から、政府による法的監督や共通ルールへの移行を左右する具体的な日程が明らかになったため。</p>
+<p>中長期的な意味<br>
+安全性評価やインシデント報告が制度化されれば、先端モデルの提供時期、APIアクセス、利用制限、開発コストに影響する可能性がある。</p>
+<p>あなたにとっての意味<br>
+直ちにAIサービスの利用条件が変わるわけではありませんが、2027年のモデル公開や利用制限を考えるうえで注目すべき日程です。</p>
+<p>解釈・評価<br>
+事実は公聴会の開催予定と証言予定者の公表であり、具体的な規制の成立ではない。評価：競合する主要企業の経営者が同じ場で説明することで、各社の安全対策や規制への姿勢を比較しやすくなる。(<a href="https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0">apnews.com</a>)</p>
+<p>次に起きそうなこと<br>
+見通し：2027年2月に向け、安全性評価の義務化や事故報告の扱いを巡る議論が活発になる可能性がある。具体的な法制化の内容と時期は未確定。</p>
+<p>ソースURL<br>
+https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0</p>
+<h3>3. Moore Threads、96GB搭載の個人向けGPUを発表</h3>
+<p>公開タイミング：2026年12月29日17:45 JST（中国・時代財経、約13時間前）<br>
+重要度：中<br>
+信頼度 / ソース種別：専門メディア</p>
+<p>3行要約<br>
+- Moore Threadsは12月29日の開発者会議で、個人向けグラフィックスカードMTT S180を発表した。<br>
+- 96GBのビデオメモリを搭載し、DirectX 12 UltimateやOpenGL 4.6への対応を説明。ゲームの実機デモも行った。<br>
+- 搭載PCのMTT Gaming Monsterも披露。予約開始日・発売日・販売価格は採用記事で確認できず、日本展開未定、日本価格未発表。</p>
+<p>選定理由<br>
+ローカルAIの実行環境ではGPUの演算性能だけでなくビデオメモリ容量が重要であり、個人向け製品で96GBを提示した点に技術的な意味があるため。</p>
+<p>中長期的な意味<br>
+大容量GPUが個人向け市場に広がれば、クラウドに依存せずに実行できるAIモデルの選択肢が増える可能性がある。GPU競争ではソフトウェア互換性も重要になる。</p>
+<p>あなたにとっての意味<br>
+ローカルAI用PCを検討するなら注目したい製品です。ただし96GBという容量だけで購入を判断せず、価格、実測性能、対応ソフトを確認する必要があります。</p>
+<p>解釈・評価<br>
+事実は96GBというメモリ容量と製品発表、対応グラフィックスAPIの説明。評価：大容量メモリは魅力的だが、AI推論速度やゲーム性能が競合製品を上回ることを示す独立した測定結果は今回の記事では確認できない。(<a href="https://wap.stockstar.com/detail/IG2026122900027355">wap.stockstar.com</a>)</p>
+<p>次に起きそうなこと<br>
+見通し：販売価格、出荷時期、主要AIフレームワークへの対応、第三者ベンチマークが市場性を判断する材料になる。日本市場への投入は未定。</p>
+<p>ソースURL<br>
+https://wap.stockstar.com/detail/IG2026122900027355</p>
+<h2>今日のMust Read</h2>
+<ol>
+<li>Gemini 4のコード流出、Googleが正式公表<br>
+   - 理由: モデルコードの流出と利用者情報の流出を区別できる公式説明です。<br>
+   - URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</li>
+<li>続報：Claudeの端末情報収集機能を撤去<br>
+   - 理由: 対象プランと更新方法を確認でき、今日の具体的な行動につながります。<br>
+   - URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</li>
+<li>米議会、主要AI企業5社のトップを公聴会へ<br>
+   - 理由: 2027年のAI規制とモデル提供条件を考える重要な日程です。<br>
+   - URL: https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0</li>
+</ol>
+<h2>深掘り候補</h2>
+<ul>
+<li>Claudeの端末情報収集と、AIアプリに許容できるアクセス範囲。</li>
+<li>Geminiのコード流出がモデル提供や開発環境の管理に与える影響。</li>
+<li>米国のAI監督強化がモデル公開やAPI利用条件を変える可能性。</li>
+<li>96GB GPUの実用性を左右する価格、推論性能、ソフト互換性。</li>
+</ul>
+<h2>全体所感</h2>
+<p>今日はAI企業が何を保護し、利用者から何を取得するのかが問われた一日です。特にClaude利用者はアプリの更新状況を確認しておきたいところです。ハードウェアでは大容量GPUの動きにも注目します。同じ日でも新着記事の取得状況によって選定結果が変わる可能性があります。</p>
+    </article>
+    <p class="footer">Generated by GitHub Actions</p>
+  </main>
+</body>
+</html>

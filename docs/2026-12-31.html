@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIニュース詳細ブリーフィング</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fa;
+      --paper: #ffffff;
+      --text: #18202a;
+      --muted: #5f6b7a;
+      --line: #d8dee7;
+      --accent: #0b6bcb;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(18px, 4vw, 40px);
+    }
+    h1, h2, h3 {
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      margin: 0 0 1.2rem;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      margin-top: 2rem;
+      padding-top: 1.4rem;
+      font-size: 1.35rem;
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin-top: 1.4rem;
+    }
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    code {
+      background: #eef2f7;
+      border-radius: 4px;
+      padding: 0.1rem 0.3rem;
+    }
+    blockquote {
+      margin: 1rem 0;
+      padding-left: 1rem;
+      color: var(--muted);
+      border-left: 4px solid var(--line);
+    }
+    .footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+<h1>AIニュース詳細ブリーフィング</h1>
+<p>配信基準時刻：2026年12月31日 7:00 JST</p>
+<h2>Selection basis / 選定基準</h2>
+<ul>
+<li>対象期間：2026年12月30日07:00〜12月31日07:00 JST（UTCでは12月29日22:00〜12月30日22:00）。この24時間以内に公開された記事・公式発表のみを対象とし、07:04 JST時点で取得できた情報を採用。</li>
+<li>ソース方針：日本語記事を優先し、公式発表や独自取材を含む海外記事も採用。主要8社を同等に評価し、AIと物理製品の双方を調査。</li>
+<li>有料記事の扱い：本文または信頼できる補強情報で実質的な内容を確認できた記事だけを採用。今回は有料記事の採用なし。</li>
+<li>除外：期間外の記事、見出しだけの情報、進展のない再掲、株価・投資判断中心の記事、年間総括、根拠の薄い将来予測。</li>
+<li>今日の上位ニュースは、Claude Desktopの非開示の追跡機能を巡る問題、GoogleとOpenAIの汎用AIによる実車走行実験、Samsungの次世代ディスプレイ、LGの軽量ノートPC。</li>
+</ul>
+<h2>今日の結論</h2>
+<ul>
+<li>Claude Desktopの非開示の追跡機能を巡り、AIアプリが端末上で取得できる情報と利用者への説明が問題に。</li>
+<li>GeminiとGPTの実車走行実験は、汎用AIが物理世界を操作する可能性を示した。ただし、公道での実用化には大きな隔たりがある。</li>
+<li>Samsungは最大720Hz対応モニター、LGは軽量な高性能ノートPCを披露予定。CES 2027に向けて、ディスプレイ性能と携帯性の進化が具体化している。</li>
+</ul>
+<h2>Apple</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Google</h2>
+<h3>1. GeminiとGPT、専用訓練なしで実車走行に成功</h3>
+<p>公開タイミング：2026年12月30日19:20 JSTごろ（Axios記事公開、約11時間40分前）<br>
+重要度：中<br>
+信頼度 / ソース種別：大手報道</p>
+<p>3行要約<br>
+- Axiosが、研究チームDrivingBenchによる汎用AIの実車走行実験を報道。<br>
+- GPT-6 Astraはトヨタ車を使った最初の試験で唯一完走し、Gemini 4 Carbonはテスラ車を使った次の試験で好成績を収めた。<br>
+- Geminiの所要時間は26〜49分で、人間の約3分には及ばず、公道での安全性や実用性を示す結果ではない。</p>
+<p>選定理由<br>
+AIエージェントが画面内の操作だけでなく、カメラで周囲を認識して物理機器を制御する方向へ進む可能性を示すため。GoogleとOpenAIの汎用モデルが専用システムとどこまで競合できるかを考える材料になる。</p>
+<p>中長期的な意味<br>
+汎用マルチモーダルAIが実世界の操作にも応用できれば、ロボット、自動車、スマートホームなどで共通のAI基盤を利用できる可能性がある。一方、リアルタイム性と安全性はモデルの推論能力とは別に評価する必要がある。</p>
+<p>あなたにとっての意味<br>
+今後のAI評価では、文章生成だけでなく、映像理解、空間認識、操作の正確さにも注目する価値があります。現時点で自動運転車の購入判断を変える段階ではありません。</p>
+<p>解釈・評価<br>
+事実：研究チームは駐車場に設けた閉鎖コースで、カメラ画像を基にAIが車両を操作する実験を行った。GoogleとOpenAIによる自動運転製品の発表ではない。評価：専用訓練なしで課題を遂行できた点は興味深いが、停止して考える時間が長く、予測不能な状況への対応能力も実証されていない。</p>
+<p>次に起きそうなこと<br>
+見通し：次の焦点は、より複雑な環境での再現性、判断遅延の短縮、失敗時の安全確保。自動車以外のロボット制御への応用研究にも注目したい。</p>
+<p>ソースURL<br>
+https://www.axios.com/2026/12/30/ai-language-models-drive-car-test</p>
+<h2>Microsoft</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Meta / Amazon</h2>
+<p>過去24時間以内に条件に合う主要ニュースはありません。</p>
+<h2>Other</h2>
+<h3>1. Claude Desktopの非開示追跡機能、削除を確認</h3>
+<p>公開タイミング：2026年12月30日11:28 JSTごろ（Axios記事の検索配信日時、米国東部時間12月29日夜）<br>
+重要度：高<br>
+信頼度 / ソース種別：大手報道</p>
+<p>3行要約<br>
+- Anthropicは12月15〜27日、Free・Pro・Max・Ultraのデスクトップ利用アカウントの10%未満で不正利用検出機能を試験したと説明。Team・Enterpriseは対象外。<br>
+- Axiosのコード調査では、端末識別情報やセキュリティ設定、Claude内の操作回数などを確認できる機能が見つかった。<br>
+- 最新版からの削除をAxiosが確認。Anthropicは試験で収集したデータを削除中としているが、実際の取得範囲や保存量は不明。</p>
+<p>選定理由<br>
+AIがOSやデスクトップアプリに深く統合されるほど、端末情報へのアクセス権限と利用者への透明性がサービス選択の重要な条件になるため。対象期間内のAxiosによるコード調査と削除確認を採用した。</p>
+<p>中長期的な意味<br>
+AIアプリの競争軸がモデル性能や料金だけでなく、端末データの取得範囲、監査可能性、利用者の同意、管理者による制御にも広がる可能性がある。法人と個人で異なるデータ保護条件にも注目が必要。</p>
+<p>あなたにとっての意味<br>
+Mac・WindowsでClaude Desktopを利用している場合は、最新版への更新を確認する価値があります。機密情報を扱う端末では、AIアプリの権限やデータ収集方針もサービス選択の条件になります。</p>
+<p>解釈・評価<br>
+事実：対象期間内に公開されたAxiosの記事では、端末の状態やアプリ内の操作頻度を確認できるコードと、その削除が報告された。Anthropic側は不正利用対策の試験で、チャット内容は読んでいないと説明している。評価：取得可能だった情報と実際に取得された情報は区別すべきであり、会話内容や入力文字列の流出が確認されたわけではない。</p>
+<p>次に起きそうなこと<br>
+見通し：収集データの詳細、削除完了の確認、今後の事前通知やオプトアウト機能の整備が焦点。競合AIサービスのデスクトップ版にも同様の透明性が求められる可能性がある。</p>
+<p>ソースURL<br>
+https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool</p>
+<h3>2. Samsung、最大720Hzの新型Odysseyを発表</h3>
+<p>公開タイミング：公式発表日：2026年12月30日（英国時間、Samsung英国公式ニュースルーム）<br>
+重要度：中<br>
+信頼度 / ソース種別：公式</p>
+<p>3行要約<br>
+- 49インチOdyssey OLED G9は5,120×1,440で360Hz、2,560×720で最大720Hzに対応。<br>
+- 32インチOLED G8は4K・360Hz、QHD・520Hz、フルHD・680Hzを切り替え可能。第5世代QD-OLEDを採用。<br>
+- 57インチNeo G9も7,680×2,160・240Hzに対応。予約開始日・発売日・価格は後日発表で、日本展開未定、日本価格未発表。</p>
+<p>選定理由<br>
+高解像度と高リフレッシュレートのどちらかを選ぶのではなく、用途に合わせて表示性能を切り替える設計が広がっている。GPU性能やPCの購入判断にも関係するため採用した。</p>
+<p>中長期的な意味<br>
+ディスプレイの進化によって、仕事・映像制作・ゲームを1台でまかなう選択肢が増える。OLEDの輝度や文字表示の改善は、ゲーム以外の一般的なPC用途への普及にも影響する。</p>
+<p>あなたにとっての意味<br>
+モニターを買い替えるなら、最大Hzだけでなく、その速度を利用できる解像度を確認することが重要です。仕事とゲームの兼用では、32インチ4Kモデルが比較候補になります。</p>
+<p>解釈・評価<br>
+事実：SamsungはCES 2027への出展モデルと主要仕様を発表した。720Hzは低解像度モードでの上限であり、5,120×1,440のまま720Hzで表示できるわけではない。評価：最大値よりも、実際に利用する解像度での表示品質やGPU負荷が購入時の判断材料になる。</p>
+<p>次に起きそうなこと<br>
+見通し：CES 2027ではRazerとの協業モデルの詳細が公開される予定。今後は国内販売の有無、価格、実測輝度、文字表示品質、接続要件を確認したい。</p>
+<p>ソースURL<br>
+https://news.samsung.com/uk/samsung-to-showcase-new-odyssey-gaming-monitor-line-up-at-ces-2027</p>
+<h3>3. LG、RTX 5060搭載の軽量17インチgram Proを披露へ</h3>
+<p>公開タイミング：2026年12月30日14:14 JST（現地時間10:44 IST、The Tech Outlook記事公開）<br>
+重要度：中<br>
+信頼度 / ソース種別：専門メディア</p>
+<p>3行要約<br>
+- 17インチモデルは軽量素材Aerominumを採用し、Intel Core UltraとNVIDIA GeForce RTX 5060 Laptop GPUを搭載。<br>
+- 16インチモデルには最大120HzのOLEDを採用。AIを利用した冷却制御やマイク・スピーカー調整なども紹介された。<br>
+- 対象期間内に公開された仕様解説記事を採用。製品発表は記事公開の前日で、予約開始日・発売日は確認できず、日本展開未定、日本価格未発表。</p>
+<p>選定理由<br>
+軽量ノートPCにも独立GPUやAIによる電力・冷却制御が広がり、性能と携帯性の両立がPC選びの重要なテーマになっているため。</p>
+<p>中長期的な意味<br>
+軽量筐体に高性能GPUを搭載する設計が普及すれば、外出先での映像編集やローカルAI処理に使えるPCの選択肢が広がる。ただし冷却能力と持続性能が重要になる。</p>
+<p>あなたにとっての意味<br>
+大画面で作業したい一方、重いクリエイター向けPCを持ち運びたくない場合に注目の製品です。GPUの型番だけで判断せず、実測性能と電池持ちを待つのが適切です。</p>
+<p>解釈・評価<br>
+事実：対象期間内の記事が、先に発表された2027年モデルの構成と機能を紹介した。17インチモデルの軽量性はメーカーによる訴求で、独立した性能検証結果ではない。評価：薄型PCではGPUの消費電力設定と冷却設計が性能を左右するため、同じRTX 5060搭載機でも性能が同等とは限らない。</p>
+<p>次に起きそうなこと<br>
+見通し：CES 2027での実機展示後は、重量、GPUの電力設定、ファン騒音、バッテリー駆動時間、国内価格が比較の焦点になる。</p>
+<p>ソースURL<br>
+https://www.thetechoutlook.com/new-release/gadgets-release/laptop/lg-electronics-to-unveil-the-2027-lg-gram-pro-lineup-at-ces-2027-led-by-the-worlds-lightest-17-inch-aerominum-laptop/</p>
+<h2>今日のMust Read</h2>
+<ol>
+<li>Claude Desktopの非開示追跡機能、削除を確認<br>
+   - 理由: AIアプリが端末上で取得できる情報と、利用者への説明の差を具体的に確認できるため。<br>
+   - URL: https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool</li>
+<li>Samsung、最大720Hzの新型Odysseyを発表<br>
+   - 理由: 次世代モニターの解像度と表示速度の組み合わせを公式仕様で比較できるため。<br>
+   - URL: https://news.samsung.com/uk/samsung-to-showcase-new-odyssey-gaming-monitor-line-up-at-ces-2027</li>
+</ol>
+<h2>深掘り候補</h2>
+<ul>
+<li>Claudeの端末情報収集：取得範囲と削除状況を追う。</li>
+<li>汎用AIの実車制御：判断速度と安全性の改善を追う。</li>
+<li>次世代OLED：高解像度と高Hzを両立する条件を比較する。</li>
+<li>軽量GPU搭載PC：冷却性能と電池持ちを検証する。</li>
+</ul>
+<h2>全体所感</h2>
+<p>年末で主要8社の公式発表は少なめです。AIの利用範囲が広がるほど、性能だけでなく権限と透明性が重要になります。一方、CESを控えたハードウェア分野は具体的な仕様発表が続いています。同日中の再実行では、新たに取得できた期間内の記事によって選定が変わる可能性があります。</p>
+    </article>
+    <p class="footer">Generated by GitHub Actions</p>
+  </main>
+</body>
+</html>
